@@ -1,0 +1,16 @@
+# Aurelia Label Studio (Tags, Labels & Stickers)
+
+> Custom tags, adhesive labels, roll labels, and die-cut stickers template with placeholder data.
+
+## Capabilities
+- Die-Cut Vinyl, Kraft, Holographic & 3D Dome Stickers
+- Roll Product, Waterproof Bottle & Transparent Clear Labels
+- Foil-Stamped & Matte Soft-Touch Hang Tags
+- Thermal Barcode, Shipping & Carton Labels
+- Tamper-Evident Security Seals & QR Serialized Labels
+
+## Demo Contact (Placeholder)
+- Website: https://aurelialabelstudio.example
+- Phone / WhatsApp: +91 90000 00000
+- Email: hello@aurelialabelstudio.example
+- Address: Unit 14, Sample Print Park, Indiranagar Stage 2, Bengaluru 560038

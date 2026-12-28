@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-dm-sans: "DM Sans", system-ui, sans-serif;
+  --font-dm-mono: "DM Mono", ui-monospace, monospace;
+
+  --color-ink: #0f0d0a;
+  --color-ink-light: #1a1714;
+  --color-charcoal: #2e2c28;
+  --color-gold: #c9a96e;
+  --color-gold-light: #e8d5b0;
+  --color-gold-dark: #7a5f23;
+  --color-cream: #f7f3eb;
+  --color-cream-dark: #ede8dc;
+  --color-ivory: #faf8f4;
+  --color-white: #ffffff;
+  --color-border: #e5e7eb;
+
+  --radius-card: 16px;
+  --radius-media: 12px;
+  --radius-pill: 9999px;
+
+  --container-max: 1280px;
+  --header-height: 80px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-white);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-dm-sans), system-ui, sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #c9a96e;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .skip-nav {
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-gold focus:px-5 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-ink;
+  }
+
+  .eyebrow {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-dark;
+  }
+
+  .eyebrow-light {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-[0.2em] text-gold;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-sans font-semibold tracking-[0.025em] transition-all duration-200 active:translate-y-0 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50;
+    min-height: 44px;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-sm {
+    min-height: 36px;
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+  }
+
+  .btn-md {
+    min-height: 44px;
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+  }
+
+  .btn-lg {
+    min-height: 52px;
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    @apply btn bg-gold text-ink shadow-gold hover:bg-gold-light hover:shadow-gold-hover;
+  }
+
+  .btn-secondary {
+    @apply btn bg-ink text-cream shadow-dark hover:bg-ink-light hover:shadow-dark-hover;
+  }
+
+  .btn-ghost {
+    @apply btn border border-ink/20 bg-transparent font-medium text-charcoal hover:border-gold hover:bg-gold/5 hover:text-gold-dark;
+  }
+
+  .btn-ghost-white {
+    @apply btn border border-cream/30 bg-transparent font-medium text-cream hover:border-gold hover:bg-gold/10 hover:text-gold-light;
+  }
+
+  .img-zoom {
+    transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .group:hover .img-zoom {
+    transform: scale(1.05);
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 36s linear infinite;
+  }
+
+  .marquee-track-slow {
+    display: flex;
+    width: max-content;
+    animation: marquee 50s linear infinite;
+  }
+
+  .marquee-wrap:hover .marquee-track,
+  .marquee-wrap:hover .marquee-track-slow {
+    animation-play-state: paused;
+  }
+}
+
+.weave-bg {
+  background-image:
+    linear-gradient(rgba(201, 169, 110, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 169, 110, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.weave-bg-dark {
+  background-image:
+    linear-gradient(rgba(201, 169, 110, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 169, 110, 0.07) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
